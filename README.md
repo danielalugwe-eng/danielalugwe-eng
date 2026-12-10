@@ -1,14 +1,17 @@
-<div align="center">
+ <div align="center">
 
 # Hi, I'm Daniel Alugwe 👋
 
-### AI Engineer | Machine Learning | MLOps | Production LLM Applications
+### AI Engineer | Machine Learning | LLM Applications | MLOps
 
-I design, build, and deploy intelligent systems that move from data and models to reliable, production-ready applications.
+I build intelligent applications that combine machine learning, data engineering and software development to solve real-world problems.
+
+My work focuses on taking AI systems beyond experimentation, developing practical, reliable and deployable solutions across industrial applications, predictive maintenance, computer vision and intelligent automation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://mlops-portfolio-peach.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-alugwe-054b8626b)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielalugwe@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danielalugwe-eng)
 
 </div>
 
@@ -16,14 +19,19 @@ I design, build, and deploy intelligent systems that move from data and models t
 
 ## About Me 🤖
 
-I'm an AI/ML Engineer based in Lagos, Nigeria, working across the full lifecycle of intelligent systems—from data preparation and model development to LLM applications, API deployment, monitoring, and cloud infrastructure.
+I'm an AI Engineer based in Lagos, Nigeria, with an academic background in Fisheries from the University of Lagos.
 
-I focus on building systems that are useful beyond the notebook: reproducible, observable, scalable, and maintainable in production.
+My work sits at the intersection of machine learning, software engineering and applied AI. I develop systems involving predictive modelling, computer vision, LLM applications, data pipelines and API deployment.
 
-- 🔭 **Currently building:** end-to-end AI systems, MLOps pipelines, predictive models, and LLM applications
-- 🌱 **Continuing to learn:** LLMOps, agentic workflows, distributed training, feature stores, and AI system evaluation
-- 💬 **Interested in:** LLM applications · RAG · MLOps · MLflow · FastAPI · Docker · Kubernetes · AWS · CI/CD
-- 🎯 **Goal:** turn machine learning research and prototypes into dependable real-world products
+I'm particularly interested in applying AI to practical challenges in fisheries, agriculture and industrial operations, where intelligent systems can improve efficiency, reduce operational costs and support better decision-making.
+
+I believe good AI engineering goes beyond building models. It involves developing systems that can be tested, deployed, maintained and used in real-world environments.
+
+- 🔭 **Currently building:** Applied AI systems, predictive maintenance solutions, LLM applications and intelligent assistants.
+- 🌱 **Exploring:** LLMOps, RAG architectures, AI agents, model evaluation and production AI systems.
+- 💬 **Interested in:** Machine Learning · Python · SQL · FastAPI · PyTorch · PostgreSQL · Docker · MLOps · RAG · LLMs.
+- 🎯 **Long-term direction:** Building practical AI solutions for fisheries, agriculture and industrial applications.
+- 🌍 **Languages:** English and French (actively developing French proficiency).
 
 ---
 
@@ -32,116 +40,154 @@ I focus on building systems that are useful beyond the notebook: reproducible, o
 **Languages and Data**
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
 
 **Machine Learning and AI**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 
-**Application and Infrastructure**
+**LLM Applications and Backend Development**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+RAG · Vector Search · pgvector · AI Agents · REST APIs · LLM Integration
+
+**MLOps, Cloud and Infrastructure**
+
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-5835CC?style=for-the-badge&logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**Experimentation and Monitoring**
+**Data Analysis and Visualization**
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
 ## What I Build 🏗️
 
+My approach to AI engineering covers the journey from raw data to deployed intelligent applications.
+
 ```text
                  Raw Data
-                    │
+                    |
                     ▼
-         ┌─────────────────────┐
-         │  Data Preparation   │  ← Cleaning · Features · Validation
-         └─────────────────────┘
-                    │
+        ┌─────────────────────┐
+        │   Data Engineering  │
+        │ Cleaning · SQL · ETL│
+        └─────────────────────┘
+                    |
                     ▼
-         ┌─────────────────────┐
-         │  Model Development  │  ← ML · LLMs · Experiment Tracking
-         └─────────────────────┘
-                    │
+        ┌─────────────────────┐
+        │  Model Development  │
+        │ ML · Deep Learning  │
+        └─────────────────────┘
+                    |
                     ▼
-         ┌─────────────────────┐
-         │  Testing and Eval.  │  ← Metrics · Quality · Regression Checks
-         └─────────────────────┘
-                    │
+        ┌─────────────────────┐
+        │   AI Applications   │
+        │ LLMs · RAG · Agents │
+        └─────────────────────┘
+                    |
                     ▼
-         ┌─────────────────────┐
-         │  Application/API    │  ← FastAPI · Docker · Model Serving
-         └─────────────────────┘
-                    │
+        ┌─────────────────────┐
+        │  Testing & Evaluation│
+        │ Metrics · Validation│
+        └─────────────────────┘
+                    |
                     ▼
-         ┌─────────────────────┐
-         │  Deploy and Operate │  ← CI/CD · Kubernetes · Cloud · Monitoring
-         └─────────────────────┘
-                    │
+        ┌─────────────────────┐
+        │  Application / API  │
+        │ FastAPI · PostgreSQL│
+        └─────────────────────┘
+                    |
                     ▼
-             Production System
+        ┌─────────────────────┐
+        │ Deployment & MLOps  │
+        │ Docker · Cloud      │
+        └─────────────────────┘
+                    |
+                    ▼
+           Production AI Systems
 ```
 
 ---
 
 ## Featured Projects 🚀
 
-### [Motor Pump Assistant](https://github.com/danielalugwe-eng/motor_pump_assistant)
+### 1. [Motor Pump Assistant](https://github.com/danielalugwe-eng/motor_pump_assistant)
 
-AI-assisted analysis and operational support for motor-pump systems.
+An AI-assisted diagnostic and operational support system for motor-pump equipment.
 
-**Focus:** Python · AI applications · predictive maintenance
+The project explores predictive maintenance and the use of AI to help interpret equipment behaviour and support technical troubleshooting.
 
----
-
-### [Industrial Mixer Predictive LLM](https://github.com/danielalugwe-eng/industrial_mixer_predictive_llm)
-
-Predictive maintenance and LLM-assisted analysis for industrial mixer systems.
-
-**Focus:** LLM applications · predictive analytics · industrial AI
+**Focus:** Python · Predictive Maintenance · Industrial AI · LLM Applications
 
 ---
 
-### [MLOps Portfolio](https://github.com/danielalugwe-eng/mlops_portfolio)
+### 2. [Fruit Quality Classification](https://github.com/danielalugwe-eng/fruit_quality)
 
-A portfolio platform presenting production-focused machine learning and MLOps projects.
+A computer vision project for automated fruit quality classification using deep learning.
 
-**Portfolio:** https://mlops-portfolio-peach.vercel.app
+The project uses MobileNetV2 to classify fruit images across 12 categories, with model deployment considerations involving ONNX and FastAPI.
 
----
-
-### [EV Performance ML](https://github.com/danielalugwe-eng/ev-performance-ml)
-
-A Dockerized FastAPI application that predicts electric vehicle driving range.
-
-**Focus:** machine learning · FastAPI · Docker · API deployment
+**Focus:** PyTorch · Computer Vision · MobileNetV2 · ONNX · FastAPI
 
 ---
 
-### [Swiss Traffic Pipeline](https://github.com/danielalugwe-eng/swiss_traffic_pipeline)
+### 3. [EV Performance ML](https://github.com/danielalugwe-eng/ev-performance-ml)
 
-An end-to-end Python pipeline for traffic data processing and machine learning.
+A machine learning application for predicting electric vehicle driving range.
 
-**Focus:** data pipelines · feature engineering · machine learning
+The project packages a predictive model into a Dockerized FastAPI application, demonstrating the transition from model development to API-based inference.
+
+**Focus:** Machine Learning · Python · FastAPI · Docker · Model Deployment
 
 ---
 
-### [Asia Livability AI](https://github.com/danielalugwe-eng/asia_livability_ai)
+### 4. [Swiss Traffic Pipeline](https://github.com/danielalugwe-eng/swiss_traffic_pipeline)
 
-A machine learning project analyzing livability indicators across Asian locations.
+An end-to-end traffic data engineering and machine learning project using Swiss traffic data.
 
-**Focus:** Python · data analysis · predictive modeling
+The project explores data processing, feature engineering, predictive modelling and experiment tracking.
+
+**Focus:** Python · DuckDB · MLflow · Data Engineering · Predictive Analytics
+
+---
+
+### 5. [MLOps Portfolio](https://github.com/danielalugwe-eng/mlops_portfolio)
+
+A portfolio of machine learning and AI engineering work, documenting practical implementations and production-oriented engineering projects.
+
+**Live Portfolio:** [mlops-portfolio-peach.vercel.app](https://mlops-portfolio-peach.vercel.app)
+
+**Focus:** Machine Learning · MLOps · AI Engineering · Software Development
+
+---
+
+## Areas of Interest 🌍
+
+I'm particularly interested in applying artificial intelligence to industries where better information and automation can make a measurable difference.
+
+- **Fisheries and Aquaculture AI:** Water-quality monitoring, pond management, predictive analytics and intelligent farm assistance.
+- **Industrial AI:** Predictive maintenance, equipment diagnostics and operational intelligence.
+- **Applied Machine Learning:** Computer vision, classification, regression and predictive modelling.
+- **LLM Engineering:** Retrieval-Augmented Generation, AI agents, knowledge-grounded assistants and intelligent automation.
+- **MLOps:** Reproducible workflows, model deployment, experiment tracking and reliable AI infrastructure.
 
 ---
 
@@ -159,126 +205,22 @@ A machine learning project analyzing livability indicators across Asian location
 
 ## Let's Connect 📬
 
-I'm open to AI/ML Engineer, MLOps Engineer, and LLM Application opportunities, as well as collaborations involving intelligent systems and production machine learning.
+I'm open to opportunities in AI Engineering, Machine Learning Engineering, MLOps and LLM Application Development.
+
+I'm also interested in collaborating on applied AI projects, particularly those addressing challenges in fisheries, agriculture, industrial operations and intelligent automation.
 
 📫 **Email:** [danielalugwe@gmail.com](mailto:danielalugwe@gmail.com)
 
----
+💼 **LinkedIn:** [Daniel Alugwe](https://www.linkedin.com/in/daniel-alugwe-054b8626b)
 
-<div align="center">
+💻 **GitHub:** [danielalugwe-eng](https://github.com/danielalugwe-eng)
 
-*"Building models that learn. Engineering systems that work."*
-
-</div>
-
-
-## About Me 🤖
-
-I'm an MLOps and Machine Learning engineer based in Lagos 🇳🇬, living at the intersection of data science and software engineering. My work spans the full ML lifecycle — from feature engineering and experiment tracking to containerised serving, orchestration, and cloud infrastructure.
-
-I believe a well-designed pipeline is as important as a well-tuned model. If it can't be reproduced, monitored, and redeployed without drama, it's not done yet.
-
-- 🔭 Currently building: **end-to-end ML pipelines with automated retraining, drift detection, and monitoring**
-- 🌱 Learning: **LLMOps, distributed training, and feature store architecture**
-- 💬 Ask me about: **MLflow · Kubeflow · DVC · Airflow · FastAPI · Docker · Kubernetes · SageMaker · Terraform · CI/CD for ML**
-- ⚡ Fun fact: I've debugged more broken Airflow DAGs than I've had hot meals — the DAGs usually win round one
-
----
-
-## My Stack 🛠️
-
-**ML & Data**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-
-**MLOps & Infrastructure**
-
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
-![Kubeflow](https://img.shields.io/badge/Kubeflow-00A3E0?style=for-the-badge&logo=kubernetes&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Experiment Tracking, Databases & Monitoring**
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-
----
-
-## What I Build 🏗️
-
-```
-                 Raw Data
-                    │
-                    ▼
-         ┌─────────────────────┐
-         │  Feature Engineering │  ← DVC · Feast
-         └─────────────────────┘
-                    │
-                    ▼
-         ┌─────────────────────┐
-         │   Model Training     │  ← MLflow · SageMaker · Kubeflow
-         └─────────────────────┘
-                    │
-                    ▼
-         ┌─────────────────────┐
-         │  CI/CD + Validation  │  ← GitHub Actions · pytest
-         └─────────────────────┘
-                    │
-                    ▼
-         ┌─────────────────────┐
-         │  Containerised API   │  ← FastAPI · Docker
-         └─────────────────────┘
-                    │
-                    ▼
-         ┌─────────────────────┐
-         │  Orchestration       │  ← Airflow · Terraform
-         └─────────────────────┘
-                    │
-                    ▼
-         ┌─────────────────────┐
-         │  K8s + Monitoring    │  ← Kubernetes · Prometheus · Grafana
-         └─────────────────────┘
-                    │
-                    ▼
-               Production ✅
-```
-
----
-
-## GitHub Stats 📊
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true)
-
-</div>
-
----
-
-## Let's Connect 📬
-
-I'm always open to collaborating on ML infrastructure projects, discussing model deployment strategies, or talking through pipeline architecture over a virtual coffee.
-
-📫 Reach me at: **danielalugwe@gmail.com**
+🌐 **Portfolio:** [View my portfolio](https://mlops-portfolio-peach.vercel.app)
 
 ---
 
 <div align="center">
 
-*"In God we trust. All others must bring data — and a working CI/CD pipeline."*
+*"Building intelligent systems. Applying AI to real-world problems."*
 
 </div>
