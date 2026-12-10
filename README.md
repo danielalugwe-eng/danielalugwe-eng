@@ -1,17 +1,5 @@
 <div align="center">
 
-# Hey, I'm Daniel Alugwe 👋
-
-### MLOps Engineer & Machine Learning Practitioner
-
-*I don't just train models, I make sure they actually survive production.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-alugwe-054b8626b)
-
-</div>
-
----<div align="center">
-
 # Hi, I'm Daniel Alugwe 👋
 
 ### AI Engineer | Machine Learning | MLOps | Production LLM Applications
